@@ -8,235 +8,198 @@
     <meta name="description" content="Mingyi Su — undergraduate researcher at the University of Waterloo working on trustworthy, self-evolving AI agents, evidence-grounded self-assessment, and multimodal representation learning and retrieval.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
     <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
-<div class="page">
+<div class="layout">
 
-    <header class="header">
-        <div class="header-text">
-            <p class="name">Mingyi Su</p>
-            <p>
-                I am an undergraduate researcher at the <a href="https://uwaterloo.ca/">University of Waterloo</a>,
-                working with <a href="https://wenhuchen.github.io/lab.html">Prof. Wenhu Chen</a> at TIGER-AI-Lab.
+    <aside class="sidebar">
+        <h1 class="name">Mingyi Su</h1>
+        <p class="role">Undergraduate Researcher<br>University of Waterloo</p>
+
+        <nav class="nav">
+            <a href="#about">About</a>
+            <a href="#publications">Publications</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+        </nav>
+
+        <ul class="links">
+            <li><a href="mailto:m7su@uwaterloo.ca">Email</a></li>
+            <li><a href="https://scholar.google.ca/citations?hl=en&amp;user=iDWKBDkAAAAJ">Google Scholar</a></li>
+            <li><a href="https://github.com/MINGYISU">GitHub</a></li>
+            <li><a href="https://huggingface.co/MINGYISU">Hugging Face</a></li>
+            <li><a href="https://www.linkedin.com/in/mingyi-su-02bb91263">LinkedIn</a></li>
+        </ul>
+    </aside>
+
+    <main class="content">
+
+        <section id="about">
+            <p class="lead">
+                I am an undergraduate at the <a href="https://uwaterloo.ca/">University of Waterloo</a>
+                studying statistics and computing, working with
+                <a href="https://wenhuchen.github.io/lab.html">Prof. Wenhu Chen</a> at TIGER-AI-Lab.
                 I have also worked with <a href="https://cs.uwaterloo.ca/~jimmylin/">Prof. Jimmy Lin</a> on
                 information retrieval and with
                 <a href="https://the-ria.ca/research/meet-our-researchers/richard-hughson/">Prof. Richard Hughson</a>
                 on machine learning for biomedical signals.
-                I am pursuing a Bachelor of Mathematics in Honours Statistics with a Computing Minor
-                (Sept 2022 – Expected Aug 2027), and I am currently an AI Developer at
-                <a href="https://uwaterloo.ca/information-systems-technology/">University of Waterloo Information Systems &amp; Technology</a>,
-                building an agentic RAG system for automated IT service-desk support.
             </p>
-            <p>
-                I am seeking graduate research opportunities. My long-term goal is to develop learning and
-                evaluation methods that keep AI agents reliable as they become increasingly capable.
-            </p>
-            <p class="contact">
-                <a href="mailto:m7su@uwaterloo.ca">Email</a> &nbsp;/&nbsp;
-                <a href="https://scholar.google.ca/citations?hl=en&amp;user=iDWKBDkAAAAJ">Scholar</a> &nbsp;/&nbsp;
-                <a href="https://github.com/MINGYISU">GitHub</a> &nbsp;/&nbsp;
-                <a href="https://huggingface.co/MINGYISU">Hugging Face</a> &nbsp;/&nbsp;
-                <a href="https://www.linkedin.com/in/mingyi-su-02bb91263">LinkedIn</a>
-            </p>
-        </div>
-        <div class="photo">
-            <div class="initials">MS</div>
-            <img src="images/profile.jpg" alt="Mingyi Su" onerror="this.remove()">
-        </div>
-    </header>
+            <p class="notice">I am seeking graduate research opportunities.</p>
 
-    <section id="research">
-        <h2>Research</h2>
-        <div class="section-text">
+            <h2>Research</h2>
             <p>
-                My research interests lie at the intersection of <strong>reinforcement learning, multimodal
-                representation, information retrieval, and AI agents</strong>, with a particular focus on
-                <strong>trustworthy, self-evolving AI agents</strong>: how agents can reliably verify their work,
-                detect their mistakes, and continuously improve through accumulated trajectories.
+                I am interested in <strong>trustworthy, self-evolving AI agents</strong>: agents that verify their
+                own work against evidence, recognize their mistakes, and improve from past experience. Current
+                directions include evidence-grounded self-assessment, adaptive agent memory, and reward modeling
+                and RL for agent decision-making.
             </p>
             <p>
-                My research centers on <strong>trustworthy and reliable AI agents</strong>: how agents can
-                verify their own work against external evidence, recognize their errors, and decide when a task
-                is truly complete. I am also interested in how reinforcement learning and reward modeling can
-                make agents more reliable, and in building rigorous benchmarks that expose the real capabilities
-                and limitations of LLMs and agents.
+                Previously, I worked on <strong>multimodal representation learning and retrieval</strong>,
+                building embedding benchmarks and models across text, images, video, and speech.
             </p>
-            <p>
-                This interest grew out of building an agentic RAG system: on 140 questions, an independent evaluator
-                rejected about 80% of the answers that the agent's own self-check had approved. This disagreement led me
-                to ask how agents can reliably assess their own work when evaluation depends heavily on model-specific
-                judgement. I hope to design <strong>systematic self-assessment mechanisms</strong> that reduce cross-model
-                subjectivity, such as claim-level evidence grounding, explicit evaluation criteria, and verifiable
-                measures of success.
-            </p>
-            <p>
-                I am also interested in how agents can use self-assessment as feedback for continuous improvement.
-                Building on my multimodal retrieval experience, I hope to investigate <strong>self-evolving memory
-                systems</strong> that selectively store, retrieve, and update multimodal execution trajectories with
-                their verified outcomes, distilling them into reusable knowledge so agents can learn from past
-                successes and failures. These verified outcomes can also provide supervision for reward modeling and
-                RL to improve agents' decision-making.
-            </p>
-            <p>
-                Previously, I have worked on <strong>multimodal representation learning and retrieval</strong>,
-                building embedding models and benchmarks that align text, images, video, and speech, and on
-                applied machine learning for biomedical time series. In MMEB-V3, I investigated whether multimodal
-                embedding models can distinguish semantic similarity from modality-specific constraints; our
-                experiments revealed that existing models often retrieve semantically correct content in the wrong
-                modality and perform inconsistently across retrieval directions.
-            </p>
-            <ul class="tags">
-                <li>Trustworthy AI agents</li>
-                <li>Evidence-grounded self-assessment &amp; agent evaluation</li>
-                <li>Self-evolving agents &amp; adaptive agent memory</li>
-                <li>Multimodal representation learning &amp; retrieval</li>
-                <li>Evaluation &amp; benchmarking of LLMs and agents</li>
+            <ul class="interests">
+                <li>Trustworthy &amp; self-evolving agents</li>
+                <li>Self-assessment &amp; agent evaluation</li>
                 <li>Reward modeling &amp; RL</li>
+                <li>Multimodal representation learning &amp; retrieval</li>
             </ul>
-        </div>
+        </section>
 
-        <div class="paper">
-            <a class="thumb" href="https://arxiv.org/abs/2604.23321"><img src="images/mmebv3.jpg" alt="MMEB-V3 overview"></a>
-            <div class="paper-body">
-                <a href="https://arxiv.org/abs/2604.23321"><span class="papertitle">MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models</span></a>
-                <div class="authors">Haohang Huang, Xuan Lu, <span class="me">Mingyi Su</span>, Xuan Zhang, Ziyan Jiang, Ping Nie, Kai Zou, Tomas Pfister, Wenhu Chen, Wei Zhang, Xiaoyu Shen, Rui Meng</div>
-                <div class="venue">COLM, 2026</div>
-                <div class="paper-links"><a href="https://arxiv.org/abs/2604.23321">arXiv</a></div>
-                <p class="paper-desc">Proposed Cross-Modal Equivalence Tuples (OmniSET) and built the cross-modal retrieval benchmark across text, image, video, and speech. Extended MSCOCO with generated video and audio, constructed hard negatives, and evaluated instruction-conditioned retrieval across all 12 directed modality pairs.</p>
-            </div>
-        </div>
+        <section id="publications">
+            <h2>Publications</h2>
 
-        <div class="paper">
-            <a class="thumb" href="https://tiger-ai-lab.github.io/VLM2Vec/"><img src="images/vlm2vec.jpg" alt="MMEB-V2 overview"></a>
-            <div class="paper-body">
-                <a href="https://openreview.net/forum?id=TpU38jbKIJ"><span class="papertitle">VLM2Vec-V2: Advancing Multimodal Embedding for Videos, Images, and Visual Documents</span></a>
-                <div class="authors">Rui Meng, Ziyan Jiang, Ye Liu, <span class="me">Mingyi Su</span>, Xinyi Yang, Yuepeng Fu, Can Qin, Raghuveer Thirukovalluru, Xuan Zhang, Zeyuan Chen, Ran Xu, Caiming Xiong, Yingbo Zhou, Wenhu Chen, Semih Yavuz</div>
-                <div class="venue">TMLR, 2026</div>
-                <div class="paper-links">
-                    <a href="https://tiger-ai-lab.github.io/VLM2Vec/">project page</a> /
-                    <a href="https://openreview.net/forum?id=TpU38jbKIJ">OpenReview</a> /
-                    <a href="https://github.com/TIGER-AI-Lab/VLM2Vec">code</a> /
-                    <a href="https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard">leaderboard</a>
+            <article class="paper">
+                <a class="thumb" href="https://arxiv.org/abs/2604.23321"><img src="images/mmebv3.jpg" alt="MMEB-V3 overview" loading="lazy"></a>
+                <div class="paper-body">
+                    <a class="papertitle" href="https://arxiv.org/abs/2604.23321">MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models</a>
+                    <div class="authors">Haohang Huang, Xuan Lu, <span class="me">Mingyi Su</span>, Xuan Zhang, Ziyan Jiang, Ping Nie, Kai Zou, Tomas Pfister, Wenhu Chen, Wei Zhang, Xiaoyu Shen, Rui Meng</div>
+                    <div class="meta"><span class="venue">COLM 2026</span><a href="https://arxiv.org/abs/2604.23321">arXiv</a></div>
+                    <p class="paper-desc">Proposed OmniSET and built the cross-modal retrieval benchmark across text, image, video, and speech.</p>
                 </div>
-                <p class="paper-desc">Led the video classification benchmark in MMEB-V2, including dataset selection, hard-negative sampling, model integration, and training and evaluation experiments. Contributed to contrastive fine-tuning of Qwen-family vision-language models, reaching a 57% overall MMEB-V2 score (SOTA at the time). Built and maintain the MMEB leaderboard, with more than 70 submissions, including from the official Qwen team.</p>
-            </div>
-        </div>
+            </article>
 
-        <div class="paper">
-            <a class="thumb" href="https://aclanthology.org/2026.acl-long.1023/"><img src="images/browsecomp.jpg" alt="BrowseComp-Plus results"></a>
-            <div class="paper-body">
-                <a href="https://aclanthology.org/2026.acl-long.1023/"><span class="papertitle">BrowseComp-Plus: A Fair and Disentangled Evaluation Benchmark for Deep Search Agents</span></a>
-                <div class="authors">Zijian Chen, Xueguang Ma, Shengyao Zhuang, Ping Nie, Kai Zou, Sahel Sharifymoghaddam, Andrew Liu, Joshua Green, Kshama Patel, Ruoxi Meng, <span class="me">Mingyi Su</span>, et al.</div>
-                <div class="venue">ACL, 2026</div>
-                <div class="paper-links">
-                    <a href="https://aclanthology.org/2026.acl-long.1023/">paper</a> /
-                    <a href="https://arxiv.org/abs/2508.06600">arXiv</a>
+            <article class="paper">
+                <a class="thumb" href="https://tiger-ai-lab.github.io/VLM2Vec/"><img src="images/vlm2vec.jpg" alt="MMEB-V2 overview" loading="lazy"></a>
+                <div class="paper-body">
+                    <a class="papertitle" href="https://openreview.net/forum?id=TpU38jbKIJ">VLM2Vec-V2: Advancing Multimodal Embedding for Videos, Images, and Visual Documents</a>
+                    <div class="authors">Rui Meng, Ziyan Jiang, Ye Liu, <span class="me">Mingyi Su</span>, Xinyi Yang, Yuepeng Fu, Can Qin, Raghuveer Thirukovalluru, Xuan Zhang, Zeyuan Chen, Ran Xu, Caiming Xiong, Yingbo Zhou, Wenhu Chen, Semih Yavuz</div>
+                    <div class="meta">
+                        <span class="venue">TMLR 2026</span>
+                        <a href="https://tiger-ai-lab.github.io/VLM2Vec/">project page</a>
+                        <a href="https://openreview.net/forum?id=TpU38jbKIJ">OpenReview</a>
+                        <a href="https://github.com/TIGER-AI-Lab/VLM2Vec">code</a>
+                        <a href="https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard">leaderboard</a>
+                    </div>
+                    <p class="paper-desc">Led the video classification benchmark; built and maintain the MMEB Leaderboard.</p>
                 </div>
-                <p class="paper-desc">Annotated and verified deep-search agent trajectories, checking each intermediate reasoning claim against retrieved evidence and removing unsupported claims.</p>
-            </div>
-        </div>
+            </article>
 
-        <div class="paper">
-            <a class="thumb" href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf"><img src="images/b3.jpg" alt="B3 method overview"></a>
-            <div class="paper-body">
-                <a href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf"><span class="papertitle">Breaking the Batch Barrier (B3) of Contrastive Learning via Smart Batch Mining</span></a>
-                <div class="authors">Raghuveer Thirukovalluru, Rui Meng, Ye Liu, Karthikeyan K, <span class="me">Mingyi Su</span>, Ping Nie, Semih Yavuz, Yingbo Zhou, Wenhu Chen, Bhuwan Dhingra</div>
-                <div class="venue">NeurIPS, 2025</div>
-                <div class="paper-links">
-                    <a href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf">paper</a> /
-                    <a href="https://arxiv.org/abs/2505.11293">arXiv</a>
+            <article class="paper">
+                <a class="thumb" href="https://aclanthology.org/2026.acl-long.1023/"><img src="images/browsecomp.jpg" alt="BrowseComp-Plus results" loading="lazy"></a>
+                <div class="paper-body">
+                    <a class="papertitle" href="https://aclanthology.org/2026.acl-long.1023/">BrowseComp-Plus: A Fair and Disentangled Evaluation Benchmark for Deep Search Agents</a>
+                    <div class="authors">Zijian Chen, Xueguang Ma, Shengyao Zhuang, Ping Nie, Kai Zou, Sahel Sharifymoghaddam, Andrew Liu, Joshua Green, Kshama Patel, Ruoxi Meng, <span class="me">Mingyi Su</span>, et al.</div>
+                    <div class="meta">
+                        <span class="venue">ACL 2026</span>
+                        <a href="https://aclanthology.org/2026.acl-long.1023/">paper</a>
+                        <a href="https://arxiv.org/abs/2508.06600">arXiv</a>
+                    </div>
+                    <p class="paper-desc">Annotated and verified deep-search agent trajectories.</p>
+                </div>
+            </article>
+
+            <article class="paper">
+                <a class="thumb" href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf"><img src="images/b3.jpg" alt="B3 method overview" loading="lazy"></a>
+                <div class="paper-body">
+                    <a class="papertitle" href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf">Breaking the Batch Barrier (B3) of Contrastive Learning via Smart Batch Mining</a>
+                    <div class="authors">Raghuveer Thirukovalluru, Rui Meng, Ye Liu, Karthikeyan K, <span class="me">Mingyi Su</span>, Ping Nie, Semih Yavuz, Yingbo Zhou, Wenhu Chen, Bhuwan Dhingra</div>
+                    <div class="meta">
+                        <span class="venue">NeurIPS 2025</span>
+                        <a href="https://papers.neurips.cc/paper_files/paper/2025/file/21aa6840fcaa0cc3a1d16bafede47a2f-Paper-Conference.pdf">paper</a>
+                        <a href="https://arxiv.org/abs/2505.11293">arXiv</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="paper">
+                <a class="thumb" href="https://tiger-ai-lab.github.io/VideoScore2/"><img src="images/videoscore2.jpg" alt="VideoScore2 overview" loading="lazy"></a>
+                <div class="paper-body">
+                    <a class="papertitle" href="https://arxiv.org/abs/2509.22799">VideoScore2: Think before You Score in Generative Video Evaluation</a>
+                    <div class="authors">Xuan He, Dongfu Jiang, Ping Nie, Minghao Liu, Zhengxuan Jiang, <span class="me">Mingyi Su</span>, et al.</div>
+                    <div class="meta">
+                        <span class="venue">TMLR 2026</span>
+                        <a href="https://tiger-ai-lab.github.io/VideoScore2/">project page</a>
+                        <a href="https://arxiv.org/abs/2509.22799">arXiv</a>
+                    </div>
+                    <p class="paper-desc">Annotated AI-generated videos with scores and rationales for reward model training.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <div class="row">
+                <div class="row-date">Sept 2026 – Dec 2026</div>
+                <div class="row-body">
+                    <div class="row-title">AI Developer – Agentic RAG Systems</div>
+                    <div class="row-sub"><a href="https://uwaterloo.ca/information-systems-technology/about-ai-innovation-systems-development">University of Waterloo Information Systems &amp; Technology</a></div>
                 </div>
             </div>
-        </div>
 
-        <div class="paper">
-            <a class="thumb" href="https://tiger-ai-lab.github.io/VideoScore2/"><img src="images/videoscore2.jpg" alt="VideoScore2 overview"></a>
-            <div class="paper-body">
-                <a href="https://arxiv.org/abs/2509.22799"><span class="papertitle">VideoScore2: Think before You Score in Generative Video Evaluation</span></a>
-                <div class="authors">Xuan He, Dongfu Jiang, Ping Nie, Minghao Liu, Zhengxuan Jiang, <span class="me">Mingyi Su</span>, et al.</div>
-                <div class="venue">TMLR, 2026</div>
-                <div class="paper-links">
-                    <a href="https://tiger-ai-lab.github.io/VideoScore2/">project page</a> /
-                    <a href="https://arxiv.org/abs/2509.22799">arXiv</a>
+            <div class="row">
+                <div class="row-date">Dec 2024 – Apr 2025; ongoing research collaboration</div>
+                <div class="row-body">
+                    <div class="row-title">AI Research Assistant – Multimodal Learning and Retrieval</div>
+                    <div class="row-sub">Prof. <a href="https://wenhuchen.github.io/">Wenhu Chen</a>, <a href="https://wenhuchen.github.io/lab.html">TIGER-AI-Lab</a>, University of Waterloo</div>
                 </div>
-                <p class="paper-desc">Annotated hundreds of AI-generated videos with numerical scores and explanatory reasoning, supporting reasoning-based reward model training.</p>
             </div>
-        </div>
-    </section>
 
-    <section id="experience">
-        <h2>Experience</h2>
-
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">AI Developer – Agentic RAG Systems</span>
-                <span class="item-date">Sept 2026 – Dec 2026</span>
+            <div class="row">
+                <div class="row-date">Sept 2025 – Apr 2026</div>
+                <div class="row-body">
+                    <div class="row-title">Research Assistant &amp; ML Developer – Biomedical Signal Modeling</div>
+                    <div class="row-sub">Prof. <a href="https://uwaterloo.ca/kinesiology-health-sciences/people-profiles/richard-hughson">Richard Hughson</a>, <a href="https://the-ria.ca/">Research Institute for Aging</a> &amp; UW</div>
+                </div>
             </div>
-            <div class="item-org"><a href="https://uwaterloo.ca/information-systems-technology/about-ai-innovation-systems-development">University of Waterloo Information Systems &amp; Technology</a></div>
-        </div>
 
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">AI Research Assistant – Multimodal Learning and Retrieval</span>
-                <span class="item-date">Dec 2024 – Apr 2025; ongoing research collaboration</span>
+            <div class="row">
+                <div class="row-date">May 2025 – Aug 2025</div>
+                <div class="row-body">
+                    <div class="row-title">Research Collaborator (part-time) – Information Retrieval</div>
+                    <div class="row-sub">Prof. <a href="https://cs.uwaterloo.ca/~jimmylin/">Jimmy Lin</a>, University of Waterloo</div>
+                </div>
             </div>
-            <div class="item-org">Prof. <a href="https://wenhuchen.github.io/">Wenhu Chen</a>, <a href="https://wenhuchen.github.io/lab.html">TIGER-AI-Lab</a>, University of Waterloo</div>
-        </div>
+        </section>
 
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">Research Assistant &amp; ML Developer – Biomedical Signal Modeling</span>
-                <span class="item-date">Sept 2025 – Apr 2026</span>
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project">
+                <a class="row-title" href="https://github.com/MINGYISU/Trustworthy-Medical-AI-Multi-Judge-Evaluation-and-Alignment-Framework">Trustworthy AI: Multi-Judge Evaluation Framework</a>
+                <p>Evaluates generated medical notes with multiple LLM judges for grounding, completeness, and documentation compliance, using judge consensus to identify reliable supervision.</p>
             </div>
-            <div class="item-org">Prof. <a href="https://uwaterloo.ca/kinesiology-health-sciences/people-profiles/richard-hughson">Richard Hughson</a>, <a href="https://the-ria.ca/">Research Institute for Aging</a> &amp; UW</div>
-        </div>
 
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">Research Collaborator (part-time) – Information Retrieval</span>
-                <span class="item-date">May 2025 – Aug 2025</span>
+            <div class="project">
+                <a class="row-title" href="https://github.com/MINGYISU/TransformerFromScratch">TransformerFromScratch</a>
+                <p>A concept-first tutorial that builds a GPT from PyTorch tensors and autograd, then explores SFT, RLHF, DPO, and GRPO.</p>
             </div>
-            <div class="item-org">Prof. <a href="https://cs.uwaterloo.ca/~jimmylin/">Jimmy Lin</a>, University of Waterloo</div>
-        </div>
-    </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+            <div class="project">
+                <a class="row-title" href="https://github.com/MINGYISU/OpenModelLab">OpenModelLab</a>
+                <p>A reproducible research codebase for pre-training, embedding training, SFT, DPO, and GRPO on open LLMs, with tools to evaluate how training changes model behavior.</p>
+            </div>
 
-        <div class="item">
-            <a class="item-title" href="https://github.com/MINGYISU/Trustworthy-Medical-AI-Multi-Judge-Evaluation-and-Alignment-Framework">Trustworthy AI: Multi-Judge Evaluation Framework</a>
-            <ul>
-                <li>Evaluates generated medical notes with multiple LLM judges for grounding, completeness, and documentation compliance, using judge consensus to identify reliable supervision.</li>
-            </ul>
-        </div>
+            <div class="project">
+                <a class="row-title" href="https://github.com/MINGYISU/NovelStudio">NovelStudio</a>
+                <p>A local-first writing studio for long-form fiction, with manuscript organization, story maps, foreshadowing tracking, a codex, and layered backups.</p>
+            </div>
+        </section>
 
-        <div class="item">
-            <a class="item-title" href="https://github.com/MINGYISU/TransformerFromScratch">TransformerFromScratch</a>
-            <ul>
-                <li>A concept-first tutorial that builds a GPT from PyTorch tensors and autograd, then explores SFT, RLHF, DPO, and GRPO.</li>
-            </ul>
-        </div>
-
-        <div class="item">
-            <a class="item-title" href="https://github.com/MINGYISU/OpenModelLab">OpenModelLab</a>
-            <ul>
-                <li>A reproducible research codebase for pre-training, embedding training, SFT, DPO, and GRPO on open LLMs, with tools to evaluate how training changes model behavior.</li>
-            </ul>
-        </div>
-
-        <div class="item">
-            <a class="item-title" href="https://github.com/MINGYISU/NovelStudio">NovelStudio</a>
-            <ul>
-                <li>A local-first writing studio for long-form fiction, with manuscript organization, story maps, foreshadowing tracking, a codex, and layered backups.</li>
-            </ul>
-        </div>
-    </section>
-
-    <footer>
-        Design adapted from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron's website</a>.
-    </footer>
+        <footer>© 2026 Mingyi Su</footer>
+    </main>
 
 </div>
 </body>
