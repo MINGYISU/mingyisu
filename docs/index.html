@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mingyi Su</title>
     <meta name="author" content="Mingyi Su">
-    <meta name="description" content="Mingyi Su — undergraduate researcher at the University of Waterloo working on trustworthy AI agents, multimodal representation learning, and evaluation of LLMs.">
+    <meta name="description" content="Mingyi Su — undergraduate researcher at the University of Waterloo working on trustworthy, self-evolving AI agents, evidence-grounded self-assessment, and multimodal representation learning and retrieval.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
@@ -24,9 +24,14 @@
                 information retrieval and with
                 <a href="https://the-ria.ca/research/meet-our-researchers/richard-hughson/">Prof. Richard Hughson</a>
                 on machine learning for biomedical signals.
+                I am pursuing a Bachelor of Mathematics in Honours Statistics with a Computing Minor
+                (Sept 2022 – Expected Aug 2027), and I am currently an AI Developer at
+                <a href="https://uwaterloo.ca/information-systems-technology/">University of Waterloo Information Systems &amp; Technology</a>,
+                building an agentic RAG system for automated IT service-desk support.
             </p>
             <p>
-                I am seeking graduate research opportunities.
+                I am seeking graduate research opportunities. My long-term goal is to develop learning and
+                evaluation methods that keep AI agents reliable as they become increasingly capable.
             </p>
             <p class="contact">
                 <a href="mailto:m7su@uwaterloo.ca">Email</a> &nbsp;/&nbsp;
@@ -46,6 +51,12 @@
         <h2>Research</h2>
         <div class="section-text">
             <p>
+                My research interests lie at the intersection of <strong>reinforcement learning, multimodal
+                representation, information retrieval, and AI agents</strong>, with a particular focus on
+                <strong>trustworthy, self-evolving AI agents</strong>: how agents can reliably verify their work,
+                detect their mistakes, and continuously improve through accumulated trajectories.
+            </p>
+            <p>
                 My research centers on <strong>trustworthy and reliable AI agents</strong>: how agents can
                 verify their own work against external evidence, recognize their errors, and decide when a task
                 is truly complete. I am also interested in how reinforcement learning and reward modeling can
@@ -53,15 +64,36 @@
                 and limitations of LLMs and agents.
             </p>
             <p>
+                This interest grew out of building an agentic RAG system: on 140 questions, an independent evaluator
+                rejected about 80% of the answers that the agent's own self-check had approved. This disagreement led me
+                to ask how agents can reliably assess their own work when evaluation depends heavily on model-specific
+                judgement. I hope to design <strong>systematic self-assessment mechanisms</strong> that reduce cross-model
+                subjectivity, such as claim-level evidence grounding, explicit evaluation criteria, and verifiable
+                measures of success.
+            </p>
+            <p>
+                I am also interested in how agents can use self-assessment as feedback for continuous improvement.
+                Building on my multimodal retrieval experience, I hope to investigate <strong>self-evolving memory
+                systems</strong> that selectively store, retrieve, and update multimodal execution trajectories with
+                their verified outcomes, distilling them into reusable knowledge so agents can learn from past
+                successes and failures. These verified outcomes can also provide supervision for reward modeling and
+                RL to improve agents' decision-making.
+            </p>
+            <p>
                 Previously, I have worked on <strong>multimodal representation learning and retrieval</strong>,
                 building embedding models and benchmarks that align text, images, video, and speech, and on
-                applied machine learning for biomedical time series.
+                applied machine learning for biomedical time series. In MMEB-V3, I investigated whether multimodal
+                embedding models can distinguish semantic similarity from modality-specific constraints; our
+                experiments revealed that existing models often retrieve semantically correct content in the wrong
+                modality and perform inconsistently across retrieval directions.
             </p>
             <ul class="tags">
                 <li>Trustworthy AI agents</li>
+                <li>Evidence-grounded self-assessment &amp; agent evaluation</li>
+                <li>Self-evolving agents &amp; adaptive agent memory</li>
                 <li>Multimodal representation learning &amp; retrieval</li>
                 <li>Evaluation &amp; benchmarking of LLMs and agents</li>
-                <li>Reward modeling &amp; RLHF</li>
+                <li>Reward modeling &amp; RL</li>
             </ul>
         </div>
 
@@ -72,7 +104,7 @@
                 <div class="authors">Haohang Huang, Xuan Lu, <span class="me">Mingyi Su</span>, Xuan Zhang, Ziyan Jiang, Ping Nie, Kai Zou, Tomas Pfister, Wenhu Chen, Wei Zhang, Xiaoyu Shen, Rui Meng</div>
                 <div class="venue">COLM, 2026</div>
                 <div class="paper-links"><a href="https://arxiv.org/abs/2604.23321">arXiv</a></div>
-                <p class="paper-desc">Proposed Cross-Modal Equivalence Tuples (OmniSET) and built the cross-modal retrieval benchmark across text, image, video, and speech.</p>
+                <p class="paper-desc">Proposed Cross-Modal Equivalence Tuples (OmniSET) and built the cross-modal retrieval benchmark across text, image, video, and speech. Extended MSCOCO with generated video and audio, constructed hard negatives, and evaluated instruction-conditioned retrieval across all 12 directed modality pairs.</p>
             </div>
         </div>
 
@@ -88,7 +120,7 @@
                     <a href="https://github.com/TIGER-AI-Lab/VLM2Vec">code</a> /
                     <a href="https://huggingface.co/spaces/TIGER-Lab/MMEB-Leaderboard">leaderboard</a>
                 </div>
-                <p class="paper-desc">Led the video classification benchmark in MMEB-V2; built and maintain the MMEB leaderboard.</p>
+                <p class="paper-desc">Led the video classification benchmark in MMEB-V2, including dataset selection, hard-negative sampling, model integration, and training and evaluation experiments. Contributed to contrastive fine-tuning of Qwen-family vision-language models, reaching a 57% overall MMEB-V2 score (SOTA at the time). Built and maintain the MMEB leaderboard, with more than 70 submissions, including from the official Qwen team.</p>
             </div>
         </div>
 
@@ -102,6 +134,7 @@
                     <a href="https://aclanthology.org/2026.acl-long.1023/">paper</a> /
                     <a href="https://arxiv.org/abs/2508.06600">arXiv</a>
                 </div>
+                <p class="paper-desc">Annotated and verified deep-search agent trajectories, checking each intermediate reasoning claim against retrieved evidence and removing unsupported claims.</p>
             </div>
         </div>
 
@@ -123,11 +156,12 @@
             <div class="paper-body">
                 <a href="https://arxiv.org/abs/2509.22799"><span class="papertitle">VideoScore2: Think before You Score in Generative Video Evaluation</span></a>
                 <div class="authors">Xuan He, Dongfu Jiang, Ping Nie, Minghao Liu, Zhengxuan Jiang, <span class="me">Mingyi Su</span>, et al.</div>
-                <div class="venue">arXiv, 2025</div>
+                <div class="venue">TMLR, 2026</div>
                 <div class="paper-links">
                     <a href="https://tiger-ai-lab.github.io/VideoScore2/">project page</a> /
                     <a href="https://arxiv.org/abs/2509.22799">arXiv</a>
                 </div>
+                <p class="paper-desc">Annotated hundreds of AI-generated videos with numerical scores and explanatory reasoning, supporting reasoning-based reward model training.</p>
             </div>
         </div>
     </section>
