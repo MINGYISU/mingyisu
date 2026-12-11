@@ -282,6 +282,23 @@ a.row-title:hover { color: var(--accent); }
 
 .project:last-child { border-bottom: 1px solid var(--rule); }
 
+.project.featured {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  padding: 14px 16px;
+  margin-bottom: 4px;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 4px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .project p {
   margin: 2px 0 0;
   color: var(--muted);
